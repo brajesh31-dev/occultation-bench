@@ -1,0 +1,15 @@
+{
+ "source":"NASA Exoplanet Archive",
+ "release":"q1_q17_dr25_koi",
+ "accessed":"2026-12-28",
+ "targets":[
+  {"id":"k10b","name":"Kepler-10 b","koi":"K00072.01","period":0.837491225,"periodError":0.000000303,"duration":1.796,"durationError":0.0104,"depth":190.4,"depthError":1.2,"source":"https://exoplanetarchive.ipac.caltech.edu/overview/Kepler%2010"},
+  {"id":"k10c","name":"Kepler-10 c","koi":"K00072.02","period":45.29422297,"periodError":0.000056,"duration":6.83,"durationError":0.0343,"depth":477.1,"depthError":3.7,"source":"https://exoplanetarchive.ipac.caltech.edu/overview/Kepler%2010"},
+  {"id":"k22b","name":"Kepler-22 b","koi":"K00087.01","period":289.864067,"periodError":0.00121,"duration":7.565,"durationError":0.108,"depth":529.1,"depthError":10.5,"source":"https://exoplanetarchive.ipac.caltech.edu/overview/kepler%2022b"},
+  {"id":"k186b","name":"Kepler-186 b","koi":"K00571.03","period":3.886795001,"periodError":0.000006844,"duration":1.7574,"durationError":0.0454,"depth":471.3,"depthError":13.1,"source":"https://exoplanetarchive.ipac.caltech.edu/overview/K00571.01"},
+  {"id":"k186c","name":"Kepler-186 c","koi":"K00571.01","period":7.26731094,"periodError":0.00001133,"duration":2.2691,"durationError":0.0434,"depth":659.1,"depthError":15.4,"source":"https://exoplanetarchive.ipac.caltech.edu/overview/K00571.01"},
+  {"id":"k186d","name":"Kepler-186 d","koi":"K00571.02","period":13.3430025,"periodError":0.0000257,"duration":2.7399,"durationError":0.0582,"depth":799.7,"depthError":18.9,"source":"https://exoplanetarchive.ipac.caltech.edu/overview/K00571.01"},
+  {"id":"k186e","name":"Kepler-186 e","koi":"K00571.04","period":22.40777833,"periodError":0.00007391,"duration":3.2881,"durationError":0.0756,"depth":661.3,"depthError":20.8,"source":"https://exoplanetarchive.ipac.caltech.edu/overview/K00571.01"},
+  {"id":"k186f","name":"Kepler-186 f","koi":"K00571.05","period":129.945392,"periodError":0.001556,"duration":5.786,"durationError":0.293,"depth":500.1,"depthError":40.4,"source":"https://exoplanetarchive.ipac.caltech.edu/overview/K00571.01"}
+ ]
+}

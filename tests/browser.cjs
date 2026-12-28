@@ -7,7 +7,12 @@ const server=http.createServer(async(req,res)=>{try{const url=new URL(req.url,'h
  for(const width of [1280,768,390,320])for(const motion of ['no-preference','reduce']){
   const page=await browser.newPage({viewport:{width,height:900},reducedMotion:motion}),errors=[],external=[];page.on('pageerror',e=>errors.push(e.message));page.on('request',r=>{if(!r.url().startsWith(url+'/')&&!r.url().startsWith('data:'))external.push(r.url())});await page.goto(url);await page.locator('#experiment').waitFor({state:'visible'});
   assert.equal(await page.locator('#catalog-rows tr').count(),8);
-  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'document overflow');
+  const geometry=await page.evaluate(()=>{
+   const viewport=innerWidth,documentWidth=document.documentElement.scrollWidth;
+   const wider=[...document.querySelectorAll('body *')].map(e=>({element:e,rect:e.getBoundingClientRect()})).filter(({element:e,rect:r})=>r.right>viewport+0.5||r.left<-.5||e.scrollWidth>e.clientWidth+1).map(({element:e,rect:r})=>({selector:e.tagName.toLowerCase()+(e.id?'#'+e.id:'')+(typeof e.className==='string'&&e.className.trim()?'.'+e.className.trim().replace(/\s+/g,'.'):''),left:Math.round(r.left),right:Math.round(r.right),width:Math.round(r.width),scrollWidth:e.scrollWidth,clientWidth:e.clientWidth,insideTable:!!e.closest('.table-wrap')}));
+   return {viewport,documentWidth,offenders:wider.filter(e=>!e.insideTable).slice(0,20),tableElements:wider.filter(e=>e.insideTable).slice(0,4)};
+  });
+  assert.ok(geometry.documentWidth<=geometry.viewport,'document overflow: '+JSON.stringify(geometry));
   assert.match(await page.locator('#catalog-name').textContent(),/Kepler-10 b/);
   assert.equal(await page.locator('#curve circle').count(),121);
   const before=Number(await page.locator('#rmse').textContent());await page.locator('#fit').click();const after=Number(await page.locator('#rmse').textContent());assert.ok(after<before);

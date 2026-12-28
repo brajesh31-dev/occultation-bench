@@ -1,0 +1,11 @@
+name: Catalog or method discrepancy
+description: Report a specific source parameter or synthetic-model concern
+title: "[Data]: "
+body:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source and discrepancy
+      description: Include the target, KOI, release column, units, uncertainty, official link and exact problem.
+    validations:
+      required: true

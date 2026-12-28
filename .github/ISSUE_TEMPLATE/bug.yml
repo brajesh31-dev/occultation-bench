@@ -1,0 +1,11 @@
+name: App behavior
+description: Report a concrete usability, accessibility, or fitting-interface regression
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps and result
+      description: Include selected target, browser/viewport and expected/actual behavior. No personal data.
+    validations:
+      required: true

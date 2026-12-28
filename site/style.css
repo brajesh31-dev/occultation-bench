@@ -15,6 +15,9 @@
   .console legend{max-width:100%;white-space:normal;overflow-wrap:anywhere}
   .range-label{grid-template-columns:minmax(0,1fr) auto}
   .range-label output{max-width:100%;overflow-wrap:anywhere}
+  /* The tablet row wraps, but the mobile column must never wrap into a second column. */
+  .actions{flex-wrap:nowrap;align-items:stretch}
+  .actions p{flex-basis:auto;min-width:0;max-width:100%;overflow-wrap:anywhere}
   .actions button{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
   .stats small{overflow-wrap:anywhere}
 }

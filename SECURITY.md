@@ -1,0 +1,9 @@
+# Security
+
+This is a static educational application with no user account, server state, payment, tracking, upload, API keys or runtime dependencies. Its main attack surfaces are the same-origin JSON source, HTML rendering, malicious or malformed data, external navigation and the CI/hosting supply chain.
+
+The data loader permits only the expected eight target records, archive source URLs, finite bounded values and nonzero uncertainties. Invalid records block the experimental workspace rather than becoming fabricated observations. Search input is treated as text and never sent outside the page. SVG attributes use numeric geometry and fixed colors; data labels are assigned using textContent. The content security policy restricts scripts, styles, images and connection sources to the application origin, bars object and form actions and disables base rewrites. Meta policy does not establish frame restrictions controlled by a hosting response header; no unsupported security-header claim is made.
+
+The release workflow explicitly validates exact full SHA, main branch and release version, restricts write scopes to the release job and keeps package registry publishing absent. CI installs one version-pinned QA package, with scripts disabled. No credential must be stored in repository code. Model/static tests include a few targeted safety checks; they are not an exhaustive vulnerability or dependency-advisory audit.
+
+For vulnerabilities, use private repository reporting if enabled. Otherwise ask for a private disclosure route without revealing exploitable details or private data in public issues. Include affected revision, safe steps and observed impact. Do not test third-party systems without authorization. The science demonstration is not an observation scheduler, medical, emergency or navigational tool.
